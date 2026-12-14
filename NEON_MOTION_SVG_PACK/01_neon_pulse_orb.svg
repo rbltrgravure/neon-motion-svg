@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">Neon Pulse Orb</title><desc id="desc">Futuristic neon green energy orb with rotating rings and pulsing core.</desc>
+<defs>
+ <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <radialGradient id="core"><stop stop-color="#efffc0"/><stop offset=".35" stop-color="#c6ff00"/><stop offset="1" stop-color="#c6ff00" stop-opacity="0"/></radialGradient>
+</defs>
+<g fill="none" stroke="#C6FF00" filter="url(#glow)">
+ <circle cx="256" cy="256" r="82" stroke-width="2" opacity=".8"/>
+ <circle cx="256" cy="256" r="118" stroke-width="1.5" stroke-dasharray="3 12" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="0 256 256" to="360 256 256" dur="18s" repeatCount="indefinite"/></circle>
+ <ellipse cx="256" cy="256" rx="178" ry="70" stroke-width="2" opacity=".8"><animateTransform attributeName="transform" type="rotate" from="0 256 256" to="360 256 256" dur="12s" repeatCount="indefinite"/></ellipse>
+ <ellipse cx="256" cy="256" rx="178" ry="70" stroke-width="1" opacity=".45" transform="rotate(60 256 256)"><animateTransform attributeName="transform" type="rotate" from="60 256 256" to="420 256 256" dur="16s" repeatCount="indefinite"/></ellipse>
+</g>
+<circle cx="256" cy="256" r="54" fill="url(#core)" filter="url(#glow)"><animate attributeName="r" values="45;59;45" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="256" cy="256" r="17" fill="#EFFFBE" filter="url(#glow)"><animate attributeName="opacity" values=".65;1;.65" dur="1.4s" repeatCount="indefinite"/></circle>
+</svg>

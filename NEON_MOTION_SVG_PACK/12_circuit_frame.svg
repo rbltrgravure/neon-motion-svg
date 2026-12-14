@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title">
+<title id="title">Neon Circuit Frame</title><defs><filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#C6FF00" filter="url(#g)" stroke-width="2">
+ <path d="M50 150V50h210M640 50h210v100M850 350v100H640M260 450H50V350"/>
+ <path d="M50 180h90l28 28h90M850 320h-90l-28-28h-90M260 50v45l35 35v70M640 450v-45l-35-35v-70" opacity=".6"/>
+ <path d="M50 250h55l30 30h80M850 250h-55l-30-30h-80" opacity=".35"/>
+ <circle cx="168" cy="208" r="5" fill="#C6FF00"/><circle cx="732" cy="292" r="5" fill="#C6FF00"/>
+ <path d="M50 50h800v400H50z" stroke-dasharray="2 18" opacity=".22"><animate attributeName="stroke-dashoffset" values="0;-40" dur="3s" repeatCount="indefinite"/></path>
+</g></svg>

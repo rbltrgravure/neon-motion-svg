@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 256" role="img" aria-labelledby="title">
+<title id="title">Neon Kinetic Arrow</title><defs><filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#C6FF00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)">
+ <path d="M45 128H440M330 35l110 93-110 93"/>
+ <path d="M45 95H300M45 161H300" stroke-width="2" opacity=".5"/>
+</g>
+<path d="M45 128H440" stroke="#C6FF00" stroke-width="2" stroke-dasharray="10 18" opacity=".8"><animate attributeName="stroke-dashoffset" values="0;-112" dur="1.3s" repeatCount="indefinite"/></path>
+</svg>

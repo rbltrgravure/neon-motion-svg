@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Neon Target Lock</title><defs><filter id="g"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#C6FF00" filter="url(#g)">
+ <circle cx="256" cy="256" r="150" stroke-width="2" stroke-dasharray="12 9"><animateTransform attributeName="transform" type="rotate" from="0 256 256" to="360 256 256" dur="20s" repeatCount="indefinite"/></circle>
+ <circle cx="256" cy="256" r="105" stroke-width="1.5" opacity=".6"/><circle cx="256" cy="256" r="58" stroke-width="2"/>
+ <path d="M256 55v95M256 362v95M55 256h95M362 256h95" stroke-width="4" stroke-linecap="round"/>
+ <path d="M256 215v82M215 256h82" stroke-width="2" opacity=".7"/>
+</g>
+<circle cx="256" cy="256" r="12" fill="#C6FF00" filter="url(#g)"><animate attributeName="r" values="8;16;8" dur="1.5s" repeatCount="indefinite"/></circle>
+</svg>

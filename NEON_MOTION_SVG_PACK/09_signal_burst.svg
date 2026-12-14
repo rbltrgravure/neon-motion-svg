@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Neon Signal Burst</title><defs><filter id="g"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#C6FF00" stroke-linecap="round" filter="url(#g)">
+ <path d="M256 256V92M256 256L372 140M256 256H420M256 256L372 372M256 256V420M256 256L140 372M256 256H92M256 256L140 140" stroke-width="4" opacity=".9"/>
+ <circle cx="256" cy="256" r="42" stroke-width="2"><animate attributeName="r" values="28;48;28" dur="2s" repeatCount="indefinite"/></circle>
+ <circle cx="256" cy="256" r="95" stroke-width="1.5" stroke-dasharray="3 12"><animate attributeName="r" values="70;110;70" dur="2.6s" repeatCount="indefinite"/></circle>
+</g>
+</svg>

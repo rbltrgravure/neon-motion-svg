@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Neon Focus Brackets</title>
+<defs><filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#C6FF00" stroke-width="5" stroke-linecap="round" filter="url(#g)">
+ <path d="M76 174V76h98M338 76h98v98M436 338v98h-98M174 436H76v-98"/>
+ <path d="M112 190v-42h42M358 148h42v42M400 322v42h-42M154 364h-42v-42" stroke-width="2" opacity=".65"/>
+ <rect x="106" y="106" width="300" height="300" rx="22" stroke-width="1" opacity=".22" stroke-dasharray="5 13">
+ <animate attributeName="opacity" values=".1;.45;.1" dur="3s" repeatCount="indefinite"/>
+ </rect>
+</g>
+<circle cx="256" cy="256" r="5" fill="#C6FF00"><animate attributeName="r" values="4;9;4" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>

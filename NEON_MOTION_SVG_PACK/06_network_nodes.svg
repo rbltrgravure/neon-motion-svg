@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Neon Network Nodes</title><defs><filter id="g"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g stroke="#C6FF00" fill="none" filter="url(#g)" stroke-width="2">
+ <path d="M256 256L110 145 82 330 220 420 390 360 420 150 256 256 110 145 390 360 82 330 420 150 220 420"/>
+ <path d="M110 145L220 420M420 150L82 330" opacity=".35"/>
+</g>
+<g fill="#C6FF00" filter="url(#g)">
+<circle cx="256" cy="256" r="13"><animate attributeName="r" values="13;17;13" dur="1.4s" repeatCount="indefinite"/></circle>
+<circle cx="110" cy="145" r="9"><animate attributeName="r" values="9;13;9" dur="1.5999999999999999s" repeatCount="indefinite"/></circle>
+<circle cx="82" cy="330" r="8"><animate attributeName="r" values="8;12;8" dur="1.7999999999999998s" repeatCount="indefinite"/></circle>
+<circle cx="220" cy="420" r="10"><animate attributeName="r" values="10;14;10" dur="2.0s" repeatCount="indefinite"/></circle>
+<circle cx="390" cy="360" r="9"><animate attributeName="r" values="9;13;9" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="420" cy="150" r="8"><animate attributeName="r" values="8;12;8" dur="2.4s" repeatCount="indefinite"/></circle>
+</g></svg>

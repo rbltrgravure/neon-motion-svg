@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Neon Loading Orbit</title><defs><filter id="g"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#C6FF00" filter="url(#g)">
+ <circle cx="256" cy="256" r="150" stroke-width="2" opacity=".2"/>
+ <circle cx="256" cy="256" r="150" stroke-width="5" stroke-linecap="round" stroke-dasharray="175 768"><animateTransform attributeName="transform" type="rotate" from="0 256 256" to="360 256 256" dur="2.2s" repeatCount="indefinite"/></circle>
+ <circle cx="256" cy="256" r="112" stroke-width="2" stroke-dasharray="2 12" opacity=".6"><animateTransform attributeName="transform" type="rotate" from="360 256 256" to="0 256 256" dur="8s" repeatCount="indefinite"/></circle>
+</g><circle cx="256" cy="256" r="12" fill="#C6FF00" filter="url(#g)"/></svg>

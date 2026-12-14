@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title id="title">Neon Energy Ring</title><defs><filter id="g"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="none" stroke="#C6FF00" filter="url(#g)">
+ <circle cx="256" cy="256" r="150" stroke-width="3" stroke-dasharray="420 40 90 30"><animateTransform attributeName="transform" type="rotate" from="0 256 256" to="360 256 256" dur="9s" repeatCount="indefinite"/></circle>
+ <circle cx="256" cy="256" r="125" stroke-width="2" stroke-dasharray="4 12" opacity=".65"><animateTransform attributeName="transform" type="rotate" from="360 256 256" to="0 256 256" dur="14s" repeatCount="indefinite"/></circle>
+ <circle cx="256" cy="256" r="95" stroke-width="1" opacity=".35"/>
+ <path d="M256 82l15 28-15 28-15-28zM430 256l-28 15-28-15 28-15zM256 430l-15-28 15-28 15 28zM82 256l28-15 28 15-28 15z" fill="#C6FF00" fill-opacity=".8"/>
+</g></svg>
